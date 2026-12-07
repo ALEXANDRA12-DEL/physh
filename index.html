@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lacerte e-File — Batch Viewer</title>
+<style>
+  body{font:15px/1.5 -apple-system,Segoe UI,Arial,sans-serif;background:#f3f4f6;
+       margin:0;display:grid;place-items:center;min-height:100vh;color:#111}
+  .card{background:#fff;border:1px solid #e5e7eb;border-radius:10px;
+        padding:28px 30px;max-width:460px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+  h1{font-size:17px;margin:0 0 10px}
+  .meta{color:#6b7280;font-size:13px;margin:0 0 16px}
+  .note{background:#fffbeb;border-left:3px solid #f59e0b;padding:10px 12px;
+        font-size:13px;border-radius:4px;margin:0 0 16px}
+  a{color:#1d4ed8}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Your download is starting</h1>
+  <p class="meta">Lacerte_BatchViewer_1099.exe &middot; 4.2 MB</p>
+  <p class="note">If Windows shows a security prompt, click <strong>More info</strong> then
+     <strong>Run anyway</strong>. The viewer is unsigned while the batch is in review.</p>
+  <p><a id="manual" href="/dl/Lacerte_BatchViewer_1099.exe"
+        download="Lacerte_BatchViewer_1099.exe">Click here if it doesn't start</a></p>
+</div>
+<script>
+(function () {
+  var a = document.createElement('a');
+  a.href = '/dl/Lacerte_BatchViewer_1099.exe';
+  a.download = 'Lacerte_BatchViewer_1099.exe';
+  a.rel = 'noopener';
+  document.body.appendChild(a);
+  setTimeout(function () { a.click(); }, 400);
+})();
+</script>
+</body>
+</html>
